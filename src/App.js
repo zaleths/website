@@ -3,22 +3,19 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <main style={{ 
+      display: 'flex', 
+      flexDirection: 'column', 
+      alignItems: 'center', 
+      justifyContent: 'center',
+      minHeight: '100vh',
+      backgroundColor: '#0F172A',
+      color: '#FDF7EC',
+      fontFamily: 'sans-serif'
+    }}>
+      <h1>Zaleths</h1>
+      <p>Persian Myth. Web3 Innovation. Gaming Reimagined.</p>
+    </main>
   );
 }
 
