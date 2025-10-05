@@ -9,11 +9,11 @@ function App() {
       <header className="hero">
         <div className="overlay">
           <img
-            src="/logo.jpg"
-            alt="Zalith Logo"
+            src="../public/logo.jpg"
+            alt="Zaleths Logo"
             className="logo"
           />
-          <h1>Zalith</h1>
+          <h1>Zaleths</h1>
           <p>Shaping the future of games, experiences, and Web3.</p>
           <a href="#about" className="cta-btn">Learn More</a>
         </div>
@@ -23,7 +23,7 @@ function App() {
       <section id="about" className="section">
         <h2>About Us</h2>
         <p>
-          At Zalith, we specialize in creating immersive video games,
+          At Zaleths, we specialize in creating immersive video games,
           gamifying real-world experiences, and innovating in the Web3 space.
           Our mission is to build products that start local and grow global.
         </p>
@@ -39,7 +39,7 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-        <p>© {new Date().getFullYear()} Zalith. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Zaleths. All rights reserved.</p>
       </footer>
     </div>
   );
